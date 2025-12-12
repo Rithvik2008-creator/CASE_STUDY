@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Anime Page</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+        }
+
+        h1 {
+            text-align: center;
+            color: navy;
+        }
+
+        .box {
+            background-color: white;
+            border: 1px solid black;
+            padding: 10px;
+            margin: 15px;
+        }
+
+        img {
+            width: 40%;
+	    height: 40%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Anime </h1>
+
+    <div class="box">
+        <h2>Solo Leveling</h2>
+	<img src="anime.jpg" alt="Solo Leveling">
+        <p>
+            Solo Leveling is an action-fantasy anime based on a very popular web novel.
+            The story follows Sung Jin-Woo, who starts as the weakest hunter in the world.
+            Everyone looks down on him because he has no strength and always gets injured.
+        </p>
+        <p>
+            But one day, he receives a special power called the “System,” which allows
+            him to grow stronger every day like a video game character. Jin-Woo slowly
+            becomes one of the strongest hunters and fights dangerous monsters.
+        </p>
+        <p>
+            The anime is known for its amazing fight scenes, powerful character growth,
+            and exciting storyline.
+        </p>
+    </div>
+
+
+    <div class="box">
+        <h2>Haikyuu!!</h2>
+        <img src="haikyuu.jpg" alt="Haikyuu">
+        <p>
+            Haikyuu is a sports anime that focuses on volleyball. The main character,
+            Hinata Shoyo, is short in height but has a strong passion for the game.
+            He dreams of becoming a great volleyball player even though everyone
+            thinks he can’t do it.
+        </p>
+        <p>
+            Hinata joins Karasuno High School and meets many teammates who support
+            him. Together, they train hard, play matches, and grow as a strong team.
+        </p>
+        <p>
+            Haikyuu teaches teamwork, hard work, motivation, and never giving up on
+            your goals, no matter how difficult they seem.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Jujutsu Kaisen</h2>
+        <img src="gojo.jpg" alt="Jujutsu Kaisen">
+        <p>
+            Jujutsu Kaisen is a supernatural action anime. The story follows Yuji Itadori,
+            a kind and athletic boy who accidentally swallows a cursed object containing
+            a powerful demon named Sukuna.
+        </p>
+        <p>
+            Because of this, Yuji gains strange powers and joins a school for jujutsu sorcerers.
+            His mission is to protect people from dangerous curses and fight evil spirits.
+        </p>
+        <p>
+            The anime is famous for its fast fights, strong characters, emotional scenes,
+            and amazing animation.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Naruto</h2>
+        <img src="naruto.jpg" alt="Naruto">
+        <p>
+            Naruto is a classic anime that follows Naruto Uzumaki, a young ninja
+            who dreams of becoming the strongest leader of his village.
+        </p>
+        <p>
+            Naruto faces many challenges because he has a powerful beast sealed inside him.
+            People used to avoid him, but he never stops trying to prove himself.
+        </p>
+        <p>
+            The anime is full of action, friendship, training, and emotional moments.
+            It teaches values like hard work, loyalty, and believing in yourself.
+        </p>
+    </div>
+
+</body>
+</html>
+

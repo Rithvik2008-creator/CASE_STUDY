@@ -1,0 +1,62 @@
+<html>
+<title></title>
+<body>
+<center><field set>
+	<legend><center> MY DETAILS </center></legend>
+	<form>
+		<label>Name :</label>
+			<input type="text"><br><br>
+		<label>Roll.no :</label>
+			<input type="text"><br><br>
+		<label>Email Id :</label>
+			<input type="email"><br><br>
+		<label>Password : </label>
+			<input type="password"><br><br>
+		<label>Gender : </label>
+			<input type="radio" name="gender">Male
+			<input type="radio" name="gender">Female
+		<br><br>
+		<label>Courses : </label>
+			<input type="radio">CSE
+			<input type="radio">IT
+			<input type="radio">CIVIL
+			<input type="radio">AIDS
+			<input type="radio">AIML
+			<input type="radio">ECE
+			<input type="radio">EEE
+			<input type="radio">CHEMICAL
+			<input type="radio">MECH
+		<br><br>
+		<label>Year : </label>
+			<input type="checkbox">First year
+			<input type="checkbox">Second year
+			<input type="checkbox">Third year
+			<input type="checkbox">Fourth year
+		<br><br>
+		<label>Class : </label>
+			<select>
+				<option> A </option>
+				<option> B </option>
+				<option> C </option>
+				<option> D </option>
+				<option> E </option>
+				<option> F </option>
+			</select>
+		<br><br>
+		<label>Age : </label>
+			<br>
+			<textarea rows="1" cols="10"></textarea>
+			<br><br>
+		<label>Address : </label>
+			<br>
+			<textarea rows="2" cols="30'></textarea>
+			<br><br>
+		<label>Phone number : </label>
+			<br>
+			<textarea rows="1" cols="20"></textarea>
+			<br><br>
+		<input type="submit" value="SUBMIT">
+	</form>
+<field set></center>
+</body>
+</html>
